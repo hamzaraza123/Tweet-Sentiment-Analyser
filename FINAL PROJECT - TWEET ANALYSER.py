@@ -1,3 +1,4 @@
+import os
 import tkinter as tk
 from tkinter import filedialog
 import pandas as pd
@@ -18,7 +19,7 @@ canvas = tk.Canvas(app, width=3900, height=3000)
 canvas.pack()
 
 # Load the background image (replace 'X.png' with your image path)
-background_image = tk.PhotoImage(file='C:/Users/ACER/Desktop/VS CODES/X.png')
+background_image = tk.PhotoImage(file=os.path.join(os.path.dirname(os.path.abspath(__file__)), 'X.png'))
 canvas.create_image(0, 0, anchor=tk.NW, image=background_image)
 
 # Label and Entry for entering a tweet

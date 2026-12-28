@@ -1,44 +1,32 @@
-# Tweet-Sentiment-Analyser
-This App can analyse the sentiment of a tweet or a csv file with tweets
+# Tweet Sentiment Analyser
 
-This project can serve as an efficient tool in Industry to identify and make predictions based on trends
+A desktop app that classifies tweets as positive, negative or neutral. Check a single tweet, or upload a CSV file to see the percentage of each.
 
-I incorporated the use of various libraries to create a frontend, and backend code for my project along with designing a simple and attractive User Interface
+**Built with:** Python, Tkinter, NLTK, TextBlob, pandas
 
-What my app does is perform sentiment analysis using TextBlob and nltk,  to calculate sentiment percentages, and render a result with sentiment classification on the UI, made using tkinter
+## Features
 
-This process is initialised after the user inputs a tweet or a csv file in the text box on the UI and clicks the generate! button. The result is printed out in the Output box on the UI along with the probability
+- Classifies a single tweet
+- Analyses a CSV file and reports sentiment percentages
+- Cleans text first by removing punctuation, numbers, links and stop words
 
+## Run it
 
+```bash
+pip install pandas nltk textblob
+python -c "import nltk; nltk.download('punkt'); nltk.download('punkt_tab')"
+python "FINAL PROJECT - TWEET ANALYSER.py"
+```
 
-TO ANALYSE A CSV FILE:
+A CSV file needs a `content` column containing the tweet text.
 
-![browse](https://github.com/hamzaraza123/Tweet-Sentiment-Analyser/assets/148256295/4c1d9d7a-02e3-4128-aa02-524e54bee216)
+## Screenshots
 
-Click on BROWSE
-Select a csv file from your file explorer
-Press Enter
-Alternatively, Paste your file path
+**Analysing a CSV file**
 
--MAKE SURE YOUR FILE IS IN CSV FORMAT
--LANGUAGE MUST BE SUPPORTED BY nltk
+![Choosing a CSV file](https://github.com/hamzaraza123/Tweet-Sentiment-Analyser/assets/148256295/4c1d9d7a-02e3-4128-aa02-524e54bee216)
+![CSV results](https://github.com/hamzaraza123/Tweet-Sentiment-Analyser/assets/148256295/af2ec583-4399-4a51-8dc6-966079a52c88)
 
+**Analysing a single tweet**
 
-![generate](https://github.com/hamzaraza123/Tweet-Sentiment-Analyser/assets/148256295/af2ec583-4399-4a51-8dc6-966079a52c88)
-
-Click on GENERATE! Button
-View the Sentiment Classification along with percentage
-
-
-
-TO ANALYSE A TWEET:
-
-![tweet](https://github.com/hamzaraza123/Tweet-Sentiment-Analyser/assets/148256295/d0099393-ea38-4378-a532-ba843373593f)
-
-Paste a tweet
-Click on GENERATE! Button
-View the Sentiment Classification
-
--NO PERCENTAGE AS IT IS ONLY ONE TWEET WITH AN OVERALL SENTIMENT
--LANGUAGE MUST BE SUPPORTED BY nltk
-
+![Single tweet result](https://github.com/hamzaraza123/Tweet-Sentiment-Analyser/assets/148256295/d0099393-ea38-4378-a532-ba843373593f)
